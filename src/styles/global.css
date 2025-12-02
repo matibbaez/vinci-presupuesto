@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Montserrat", sans-serif; /* Moderna y geométrica */
+  --font-serif: "Cinzel", serif; /* Para detalles de lujo */
+
+  /* Mantenemos los colores que funcionaban bien */
+  --color-brand-dark: #1e293b; 
+  --color-brand-primary: #0f172a; 
+  --color-accent: #f97316; 
+  --color-accent-hover: #ea580c; 
+  --color-bg-light: #f8fafc;
+}
